@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobby Learning - Competitions</title>
+    <link rel="stylesheet" href="css/competitions.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/Logo.png" alt="Areté" class="logo-img">
+                <h1>Areté</h1>
+            </div>
+            <div class="nav-menu">
+                <ul>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="#" onclick="showCompetitions()">Competitions</a></li>
+                    <li><a href="store.html">Store</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li class="language-switcher">
+                        <button class="lang-btn" onclick="toggleLanguage()">
+                            <span id="currentLang">EN</span>
+                        </button>
+                    </li>
+                    <li><a href="#" onclick="logout()">Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+        <div class="competitions-header">
+            <h2>Hobby Competitions</h2>
+            <p>Participate in competitions and showcase your skills</p>
+        </div>
+        
+        <div class="competition-filters">
+            <div class="filter-group">
+                <label for="categoryFilter">Category:</label>
+                <select id="categoryFilter" onchange="filterCompetitions()">
+                    <option value="all">All Categories</option>
+                    <option value="sports">Sports</option>
+                    <option value="music">Music</option>
+                    <option value="art">Art</option>
+                    <option value="handcrafts">Handcrafts</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="locationFilter">Location:</label>
+                <select id="locationFilter" onchange="filterCompetitions()">
+                    <option value="all">All Locations</option>
+                    <option value="UAE">UAE</option>
+                    <option value="international">International</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="competitions-grid" id="competitionsGrid">
+            <!-- Competitions will be dynamically loaded here -->
+        </div>
+    </main>
+    
+    <script src="js/competitions.js"></script>
+</body>
+</html>

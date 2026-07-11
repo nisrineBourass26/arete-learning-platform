@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobby Learning - Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/Logo.png" alt="Areté" class="logo-img">
+                <h1>Areté</h1>
+            </div>
+            <div class="nav-menu">
+                <ul>
+                    <li><a href="#" onclick="showProfile()">Profile</a></li>
+                    <li><a href="#" onclick="showCompetitions()">Competitions</a></li>
+                    <li><a href="store.html">Store</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li class="language-switcher">
+                        <button class="lang-btn" onclick="toggleLanguage()">
+                            <span id="currentLang">EN</span>
+                        </button>
+                    </li>
+                    <li><a href="#" onclick="logout()">Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+        <div class="welcome-section">
+            <h2>Welcome back, <span id="userName">User</span>!</h2>
+            <p>Choose a category to start learning</p>
+        </div>
+        
+        <div class="categories-grid">
+            <div class="category-card" onclick="goToCategory('sports')">
+                <div class="category-image">
+                    <!-- Add your sport picture here in the local link -->
+                    <img src="images/sports.jpg" alt="Sports">
+                </div>
+                <h3>Sports</h3>
+                <p>Physical activities and fitness</p>
+            </div>
+            
+            <div class="category-card" onclick="goToCategory('music')">
+                <div class="category-image">
+                    <!-- Add your music picture here in the local link -->
+                    <img src="images/music.jpg" alt="Music">
+                </div>
+                <h3>Music</h3>
+                <p>Learn musical instruments</p>
+            </div>
+            
+            <div class="category-card" onclick="goToCategory('art')">
+                <div class="category-image">
+                    <!-- Add your art picture here in the local link -->
+                    <img src="images/art.jpg" alt="Art">
+                </div>
+                <h3>Art</h3>
+                <p>Creative expression and design</p>
+            </div>
+            
+            <div class="category-card" onclick="goToCategory('handcrafts')">
+                <div class="category-image">
+                    <!-- Add your handcrafts picture here in the local link -->
+                    <img src="images/handcrafts.jpg" alt="Handcrafts">
+                </div>
+                <h3>Handcrafts</h3>
+                <p>Traditional crafting skills</p>
+            </div>
+        </div>
+    </main>
+    
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

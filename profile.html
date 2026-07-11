@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobby Learning - Profile</title>
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/Logo.png" alt="Areté" class="logo-img">
+                <h1>Areté</h1>
+            </div>
+            <div class="nav-menu">
+                <ul>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="#" onclick="showProfile()">Profile</a></li>
+                    <li><a href="#" onclick="showCompetitions()">Competitions</a></li>
+                    <li><a href="store.html">Store</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li class="language-switcher">
+                        <button class="lang-btn" onclick="toggleLanguage()">
+                            <span id="currentLang">EN</span>
+                        </button>
+                    </li>
+                    <li><a href="#" onclick="logout()">Logout</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+        <div class="profile-container">
+            <div class="profile-header">
+                <h2>My Profile</h2>
+                <div class="profile-info">
+                    <div class="avatar">
+                        <img src="images/Logo.png" alt="Profile Avatar">
+                    </div>
+                    <div class="user-details">
+                        <h3 id="profileName">User Name</h3>
+                        <p id="profileEmail">user@example.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="profile-sections">
+                <div class="section">
+                    <h3>Personal Information</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <label>Full Name:</label>
+                            <span id="fullName">User Name</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Email:</label>
+                            <span id="email">user@example.com</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Member Since:</label>
+                            <span id="memberSince">January 2024</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Student ID:</label>
+                            <span id="studentId">HL-2024-001</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3>Enrolled Courses</h3>
+                    <div class="courses-list" id="enrolledCourses">
+                        <!-- Enrolled courses will be displayed here -->
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h3>Competition History</h3>
+                    <div class="competitions-list" id="competitionHistory">
+                        <!-- Competition history will be displayed here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <script src="js/profile.js"></script>
+</body>
+</html>
